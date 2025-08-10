@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lila Cacao — Sacred Cacao from the Heart of the Caribbean</title>
+  <link rel="icon" href="assets/favicon.png" sizes="any">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Ceremonial-grade Dominican cacao for rituals, wellness, and mindful living. Wholesale for spiritual shops.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex between center">
+      <a class="brand" href="#"><span aria-hidden="true">🍫</span> Lila Cacao</a>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#wholesale">Wholesale</a>
+        <a href="#rituals">Ritual Guide</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button id="cartBtn" class="cart-btn" aria-label="Open cart">Cart <span id="cartCount" class="badge">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Open the Heart with Dominican Cacao</h1>
+        <p>Smallholder-grown, ceremonial-grade cacao sourced from the Dominican Republic. Sustainably traded, stone-ground, and crafted for ceremonies, meditation, and mindful living.</p>
+        <div class="cta-row">
+          <a href="#shop" class="btn">Shop Ceremonial Cacao</a>
+          <a href="#wholesale" class="btn btn-outline">Wholesale for Spiritual Stores</a>
+        </div>
+        <p class="tiny mt-2">Owner? Visit the <a href="admin.html">Admin Dashboard</a>.</p>
+      </div>
+      <img class="hero-img" src="assets/cacao-hero.svg" alt="Illustration of cacao pods and leaves">
+    </div>
+  </main>
+
+  <section id="shop" class="section">
+    <div class="container">
+      <h2>Shop</h2>
+      <p class="subtle">All products are vegan, gluten-free, and crafted without additives. Ships from the Dominican Republic and the U.S. depending on stock.</p>
+      <div id="productGrid" class="grid"></div>
+    </div>
+  </section>
+
+  <section id="wholesale" class="section alt">
+    <div class="container">
+      <h2>Wholesale for Spiritual & Wellness Stores</h2>
+      <p>We supply yoga studios, metaphysical shops, and retreat centers with bulk ceremonial cacao and ritual kits. Submit an inquiry and we’ll send a line sheet with pricing tiers within 24 hours (simulated).</p>
+      <form id="whForm" class="form" novalidate>
+        <div class="grid-2">
+          <label>Business Name<input name="business" required></label>
+          <label>Contact Name<input name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Phone<input name="phone"></label>
+          <label>City, State<input name="location" required></label>
+          <label>Estimated Monthly Volume
+            <select name="volume" required>
+              <option value="">Choose...</option>
+              <option>10–20 lb</option>
+              <option>20–50 lb</option>
+              <option>50–100 lb</option>
+              <option>100+ lb</option>
+            </select>
+          </label>
+        </div>
+        <label>Notes / Intent (e.g., ceremony nights, blends)<textarea name="notes" rows="4"></textarea></label>
+        <button class="btn" type="submit">Request Line Sheet</button>
+        <p id="whMsg" class="success" hidden>Thanks! Your wholesale inquiry has been received. We’ll reply by email with pricing (simulated).</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="rituals" class="section">
+    <div class="container">
+      <h2>Ritual Guide</h2>
+      <div class="grid-2">
+        <div>
+          <h3>Simple Heart-Opening Ritual (15 min)</h3>
+          <ol class="ritual">
+            <li>Warm 6–8 oz water or plant milk. Do not boil.</li>
+            <li>Whisk 20–25 g of cacao with a pinch of cinnamon and cayenne.</li>
+            <li>Hold the cup at the heart and set an intention.</li>
+            <li>Sip slowly with 6 deep breaths, eyes soft or closed.</li>
+            <li>Journal 3 lines about anything that arises.</li>
+          </ol>
+          <p class="subtle">Tip: Play 528 Hz or gentle forest ambience to support presence.</p>
+        </div>
+        <div>
+          <img src="assets/ritual.svg" alt="Minimal ritual illustration" class="card-img">
+          <div class="note">Need facilitation resources for your shop or studio? Ask about our printable ritual cards in the wholesale request.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section alt">
+    <div class="container grid-2">
+      <div>
+        <h2>About Lila Cacao</h2>
+        <p>We partner with Dominican smallholders growing Trinitario and Criollo varieties. Fermented and stone-ground for a velvety cup, our cacao honors the land, the farmers, and the spirit of cacao. A portion of proceeds supports agroforestry training in cacao communities.</p>
+        <ul class="checks">
+          <li>Direct trade & fair pay</li>
+          <li>Compostable packaging</li>
+          <li>Batch-tested for quality</li>
+        </ul>
+      </div>
+      <img src="assets/about.svg" alt="Cacao farm scene illustration" class="card-img">
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Contact</h2>
+      <form id="contactForm" class="form" novalidate>
+        <div class="grid-2">
+          <label>Your Name<input name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+        </div>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Send Message</button>
+        <p id="cMsg" class="success" hidden>Thanks! Your message has been received (simulated). We’ll reply by email.</p>
+      </form>
+    </div>
+  </section>
+
+  <div id="cartPanel" class="cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCart" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="flex between"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <button id="checkoutBtn" class="btn full">Checkout (Simulated)</button>
+      <p id="checkoutMsg" class="success" hidden>Order placed! You’ll receive a confirmation email (simulated).</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container flex between center">
+      <p>© <span id="year"></span> Lila Cacao • All rights reserved</p>
+      <div class="tiny">
+        <a href="#shipping">Shipping & Returns</a> •
+        <a href="#privacy">Privacy</a> •
+        <a href="admin.html">Admin</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

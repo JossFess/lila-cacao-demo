@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lila Cacao — Admin Dashboard</title>
+  <link rel="icon" href="assets/favicon.png" sizes="any">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin">
+  <header class="site-header">
+    <div class="container flex between center">
+      <a class="brand" href="index.html">Lila Cacao</a>
+      <nav class="nav"><a href="index.html">← Public Site</a></nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Admin Dashboard</h1>
+      <p class="subtle">Password: <code>lila</code> (demo)</p>
+
+      <div id="authBox" class="card">
+        <label>Enter Password
+          <input id="adminPass" type="password" placeholder="••••">
+        </label>
+        <button id="loginBtn" class="btn">Enter</button>
+        <p id="authMsg" class="error" hidden>Incorrect password.</p>
+      </div>
+
+      <div id="adminPanels" class="grid-3" hidden>
+        <section class="card">
+          <h2>Orders</h2>
+          <div id="ordersList" class="list"></div>
+          <button id="seedOrders" class="btn btn-outline">Seed Sample Orders</button>
+        </section>
+
+        <section class="card">
+          <h2>Inventory</h2>
+          <div class="list">
+            <label>1 lb Ceremonial Brick — <input id="inv_brick1" type="number" min="0"> <span class="tiny">units</span></label>
+            <label>2 lb Ceremonial Brick — <input id="inv_brick2" type="number" min="0"> <span class="tiny">units</span></label>
+            <label>Ritual Kit — <input id="inv_kit" type="number" min="0"> <span class="tiny">units</span></label>
+          </div>
+          <button id="saveInv" class="btn">Save Inventory</button>
+          <p class="tiny">Inventory syncs with the storefront (client-side demo).</p>
+        </section>
+
+        <section class="card">
+          <h2>Wholesale Leads</h2>
+          <div id="wholesaleList" class="list"></div>
+          <button id="exportLeads" class="btn btn-outline">Export CSV</button>
+        </section>
+
+        <section class="card">
+          <h2>Price & Shipping</h2>
+          <label>Domestic Flat Shipping (USD) <input id="shipFlat" type="number" step="0.01"></label>
+          <label>Free Shipping Threshold (USD) <input id="shipFree" type="number" step="0.01"></label>
+          <button id="saveShip" class="btn">Save</button>
+        </section>
+
+        <section class="card">
+          <h2>Site Settings</h2>
+          <label>Announcement Bar <input id="announce" placeholder="e.g., New harvest arriving next week"></label>
+          <button id="saveSettings" class="btn">Save</button>
+          <button id="resetDemo" class="btn btn-outline">Reset Demo Data</button>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container flex between center">
+      <p>© <span id="year"></span> Lila Cacao</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
